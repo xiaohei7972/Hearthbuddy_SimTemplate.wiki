@@ -1,3 +1,6 @@
+ # 更新thatcool大佬整合的wiki
+ -ihttps://gitee.com/thatcool/HSAi/wikis/%E7%82%89%E7%9F%B3Ai%E8%B5%84%E6%96%99%E6%95%B4%E7%90%86
+
  **代码阅读：** 
 wjh 博客  关于ai类讲解，sim讲解
 http://blog.wjhwjhn.com/archives/16/
